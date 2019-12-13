@@ -27,4 +27,4 @@ AlphaZero 可以轻松战胜其上一代AlphaGo; 整个团队的技术方案在�
  2. 简单专家系统
  3. 蒙特卡罗搜索（MCTS）
  4. 卷积神经网络
- 5. [Alphozero](https://github.com/LouisCaixuran/gomoku/wiki/%E6%80%BB%E4%BD%93%E6%96%B9%E6%A1%88)
+ 5. [Alphozero](https://github.com/LouisCaixuran/gomoku/wiki/AlphaZero)
