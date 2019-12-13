@@ -1,4 +1,4 @@
-# alphazero自训练的整体设计框架
+# 整体设计框架
 ```
      policy_net/value_net    ----->        mcts   
             ^                               |
