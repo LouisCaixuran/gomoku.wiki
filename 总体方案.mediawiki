@@ -6,8 +6,11 @@
             |                               v 
           train             <-----     self-play 
 '''
+
 ## 模块说明
+
 ### policy_net/value_net
+
 * 神经网络结构：
 ```     
 policy_net: input ---> (conv-relu ... conv-relu)  ---> affine ---> affine ---> softmax
