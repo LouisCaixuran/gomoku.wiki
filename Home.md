@@ -23,8 +23,7 @@ AlphaZero 可以轻松战胜其上一代AlphaGo; 整个团队的技术方案在�
  该项目的文档和代码库:https://github.com/LouisCaixuran/gomoku-ui
 
 # 学习内容
- 1. 程序设计框架
- 2. 简单专家系统
- 3. [蒙特卡罗搜索(MCTS)](https://github.com/LouisCaixuran/gomoku/wiki/MCTS)
- 4. 卷积神经网络
- 5. [Alphozero](https://github.com/LouisCaixuran/gomoku/wiki/AlphaZero)
+ 1. [蒙特卡罗搜索(MCTS)](https://github.com/LouisCaixuran/gomoku/wiki/MCTS)
+ 2. [卷积神经网络](https://github.com/LouisCaixuran/gomoku/wiki/CNN)
+ 3. [Alphozero原理](https://github.com/LouisCaixuran/gomoku/wiki/AlphaZero)
+ 4. [程序设计框架](https://github.com/LouisCaixuran/gomoku/wiki/Gomoku)
