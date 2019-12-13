@@ -1,10 +1,10 @@
 # 整体设计框架
-
-
+"""
      policy_net/value_net    ----->       mcts  
             ^                               |
             |                               | 
             |                               V 
           train             <-----     self-play 
+"""
  
        
