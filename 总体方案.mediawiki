@@ -6,21 +6,18 @@
             |                               v 
           train             <-----     self-play 
 '''
- 
 ## 模块说明
 ### policy_net/value_net
 * 神经网络结构：
-'''     
-     policy_net: input ---> conv-relu ---> conv-relu --->conv-relu ---> affine ---> affine ---> softmax
-     value_net : input ---> conv-relu ---> conv-relu --->conv-relu ---> affine ---> affine ---> tanh
-'''
-
-* policy_net 输入和输出
- '''
-     current_state --->  policy_net  --->  action-prob
- '''
- 输入:棋盘当前状态current_state
- 输出：action_porb当前局面下，每个可选的概率
+```     
+policy_net: input ---> (conv-relu ... conv-relu)  ---> affine ---> affine ---> softmax
+value_net : input ---> (conv-relu ... conv-relu)  ---> affine ---> affine ---> tanh
+```
+   * policy_net :策略网络
+      * 网络示意     
+        `current_state --->  policy_net  --->  action-prob`
+      * 输入:棋盘当前状态current_state
+      * 输出：action_porb当前局面下，每个可选位置选择的概率
 
 * value_net 输入和输出
 
