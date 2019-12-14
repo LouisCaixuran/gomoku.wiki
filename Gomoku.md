@@ -1,15 +1,26 @@
 # 整体设计框架
-```
-     policy_net/value_net    ----->        mcts   
-            ^                               |
-            |                               | 
-            |                               v 
-          train             <-----     self-play 
-```
-* 走棋网络（policy_net），给定当前局面，预测/采样下一步的走棋;
-* 估值网络（value_net），给定当前局面，估计是白胜还是黑胜。
-* 蒙特卡罗树搜索（Monte Carlo Tree Search，MCTS)，把以上二部分连起来，形成一个完整的系统。
-* 强化学习(self-play + train)：通过自我对弈进行神经网络的训练
+
+## gomoku的框架
+
+* 对弈模型
+![gomoku_02](./img/gomoku_02.png)
+
+* 各类棋手的定义
+![gomoku_01](./img/gomoku_01.png)
+
+## alphazero的框架
+
+* 模块划分
+
+![gomoku_03](./img/gomoku_03.png)
+
+* 神经网络模块，包括两张网络：
+   * 走棋网络（policy_net），给定当前局面，预测/采样下一步的走棋;
+   * 估值网络（value_net），给定当前局面，估计是白胜还是黑胜。
+* AlphaZero模块：基于蒙特卡罗树搜索（Monte Carlo Tree Search，MCTS)+ policy_net + value_net 的机器棋手
+* 自对弈self-play模块 ：通过自对弈获取对弈的数据，作为训练网络使用
+* 训练train模块：对两张神经网络进行训练
+* 自对弈模块和训练模块，组成了一个强化学习的系统
 
 
 ## 模块说明
