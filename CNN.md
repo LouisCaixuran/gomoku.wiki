@@ -1,5 +1,10 @@
 # 神经网络
 
+## 收集的torch学习资料
+1. [jcjohnson编写的pytorch-examples](https://github.com/jcjohnson/pytorch-examples)
+2. [yunjey编写的pytorch-tutorial](https://github.com/yunjey/pytorch-tutorial)
+3. [torch中文学习网站](http://pytorch.cn/)
+
 ## 人工神经网络ANN:
 人工神经网络（ANN）是一种从信息处理角度对人脑神经元网络进行抽象从而建立的某种简单模型，按不同的连接方式组成不同的网络; 核心是多层感知器和反向传播算法
 
